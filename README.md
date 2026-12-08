@@ -1,6 +1,6 @@
 # Практика по курсу Git и GitHub
 
-Локальный учебный проект по [плейлисту ITDoctor](https://www.youtube.com/playlist?list=PLuY6eeDuleIMtvOvJBAbakwcIdEt7IAXT).
+Локальный учебный проект по [плейлисту ITDoctor](https://www.youtube.com/playlist?list=PLuY6eeDuleIMtvOvJBAbakwcIdEt7IAXT). Проект опубликован в [Muhammedzhan17/teest](https://github.com/Muhammedzhan17/teest/tree/git-course-practice), ветка `git-course-practice`; существующая ветка `main` сохранена.
 
 Страница `index.html` повторяет пример автора с `Hello, World!`. В истории Git есть начальный коммит, следующий коммит, отдельная демонстрация отмены, ветка с изменениями и слияние. Дополнительные файлы показывают Markdown, GitHub Pages, шаблон профиля, черновик Gist и локальную имитацию ветки для Pull Request.
 
@@ -23,4 +23,4 @@ git lg
 - Локальная ветка и слияние как безопасная модель Pull Request.
 - `.gitignore` и клонирование проекта.
 
-Публикация GitHub, удаление удалённого репозитория и синхронизация настроек редактора требуют отдельных действий с аккаунтом. Эти шаги отмечены в [списке уроков](LESSONS.md); ничего не отправляется в интернет автоматически.
+Папка на Рабочем столе связана с GitHub через `origin`; её локальная ветка `main` отслеживает `origin/git-course-practice`. Другие внешние шаги отмечены в [списке уроков](LESSONS.md).
