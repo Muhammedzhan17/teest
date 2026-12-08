@@ -2,4 +2,3 @@
 .env
 *.local
 scratch.log
-/clone-demo/
