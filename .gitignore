@@ -1,0 +1,5 @@
+﻿# Local-only files and examples
+.env
+*.local
+scratch.log
+/clone-demo/
