@@ -1,0 +1,7 @@
+Учебный фрагмент для локального черновика Gist.
+
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+
+console.log(greet("World"));
